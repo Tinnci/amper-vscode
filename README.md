@@ -124,7 +124,7 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 
 ## License
 
-MIT License - See [LICENSE](LICENSE) for details.
+MIT + No Capture License (MITNC-1.1) - See [LICENSE](LICENSE) for details.
 
 ---
 

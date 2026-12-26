@@ -148,4 +148,4 @@ When Amper updates:
 
 ## License
 
-MIT License - Same as the amper-vscode extension
+MIT + No Capture License (MITNC-1.1) - Same as the amper-vscode extension (see [LICENSE](../../LICENSE))
